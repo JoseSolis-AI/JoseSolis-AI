@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Jose Solis 👋
 
-<!--
-**JoseSolis-AI/JoseSolis-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI major at Southwestern Oklahoma State University, building practical AI tools that solve real business problems.
 
-Here are some ideas to get you started:
+**What I'm working on**
+- AI automations with Zapier, Make, and n8n
+- Chatbots and RAG apps with Python and LLM APIs
+- Sports data projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently learning:** Python, SQL, and RAG pipelines
+
+**Find me:** [LinkedIn](https://www.linkedin.com/in/jose-solis-41aa87228/) 
+[Upwork](https://www.upwork.com/freelancers/~01e43082575b579c9b?viewMode=1&mp_source=share)
