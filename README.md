@@ -9,5 +9,7 @@ AI major at Southwestern Oklahoma State University, building practical AI tools 
 
 **Currently learning:** Python, SQL, and RAG pipelines
 
-**Find me:** [LinkedIn](https://www.linkedin.com/in/jose-solis-41aa87228/) 
-[Upwork](https://www.upwork.com/freelancers/~01e43082575b579c9b?viewMode=1&mp_source=share)
+**Projects**
+- [Missed Call Calculator](https://github.com/YOUR-USERNAME/missed-call-calculator): estimates revenue small businesses lose from missed calls
+
+**Find me:** [LinkedIn](https://www.linkedin.com/in/jose-solis-41aa87228/) · [Upwork](https://www.upwork.com/freelancers/~01e43082575b579c9b)
